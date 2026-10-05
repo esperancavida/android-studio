@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">Asha_LAB</string>
+    <string name="WelcomeToLogin">Login</string>
+    <string name="WelcomeToSignup">Register</string>
+    <string name="Fullname">Full Name</string>
+    <string name="FullnameHint">Enter your Full Name</string>
+    <string name="Email">Email</string>
+    <string name="EmailHint">Enter your Email</string>
+    <string name="Password">Password</string>
+    <string name="PasswordHint">Enter your Password</string>
+    <string name="RememberMe">Remember Me</string>
+    <string name="ForgetPassword">Forget Password?</string>
+    <string name="login">Login</string>
+    <string name="DontHaveAnAccount">Don\'t Have An Account?</string>
+    <string name="SignUp">Sign up</string>
+    <string name="Dashboard">Welcome to Dashboard</string>
+    <string name="Backtologin">Back to Login</string>
+    <string name="Confirmpassword">Confirm Password</string>
+    <string name="ConfirmpasswordHint">Enter Confirm Password</string>
+    <string name="Register">Register</string>
+    <string name="AlreadyHaveAnAccount">Already Have An Account?</string>
+    <string name="gender">Gender</string>
+    <string name="male">Male</string>
+    <string name="female">Female</string>
+    <string name="others">Others</string>
+    <string-array name="genderValue">
+        <item>Select Gender</item>
+        <item>Male</item>
+        <item>Female</item>
+        <item>Others</item>
+    </string-array>
+    <string name="title_activity_login">LoginActivity</string>
+
+</resources>

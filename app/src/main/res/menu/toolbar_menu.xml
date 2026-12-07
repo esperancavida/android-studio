@@ -2,27 +2,26 @@
 <menu xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto">
     <item
-        android:id="@+id/home"
+        android:id="@+id/Home"
         android:icon="@drawable/home_icon30"
-        app:showAsAction="always"
+        app:showAsAction="never"
         android:title="Home"/>
 
     <item
-        android:id="@+id/contact"
-        android:icon="@drawable/contact_icon24"
-        app:showAsAction="always"
-        android:title="Contact"/>
-    <item
-        android:id="@+id/notification"
-        android:icon="@drawable/notification_icon24"
-        app:showAsAction="always"
-        android:title="Notification"/>
-    <item
-        android:id="@+id/user"
+        android:id="@+id/Profile"
         android:icon="@drawable/user_icon24"
-        app:showAsAction="always"
-        android:title="user"/>
-
+        app:showAsAction="never"
+        android:title="Profile"/>
+    <item
+        android:id="@+id/Settings"
+        android:icon="@drawable/settings_icon24"
+        app:showAsAction="never"
+        android:title="Settings"/>
+<!--    <item-->
+<!--        android:id="@+id/notification"-->
+<!--        android:icon="@drawable/notification_icon24"-->
+<!--        app:showAsAction="always"-->
+<!--        android:title="Notification"/>-->
 
 
 </menu>

@@ -11,7 +11,7 @@ import java.util.List;
 
 public class ViewpagerAdapter extends FragmentPagerAdapter {
     private List<String> fragmentTitleList=new ArrayList<>();
-    private List<Fragment> fragmentList=new ArrayList<>();
+    private List<Fragment> fragmentList=new ArrayList<>();//list of class
     public ViewpagerAdapter(@NonNull FragmentManager fm) {
         super(fm);
     }

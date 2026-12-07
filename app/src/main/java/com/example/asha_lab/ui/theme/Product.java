@@ -1,5 +1,5 @@
 package com.example.asha_lab.ui.theme;
-
+//data class
 public class Product {
 String productTitle;
 String productDescription;

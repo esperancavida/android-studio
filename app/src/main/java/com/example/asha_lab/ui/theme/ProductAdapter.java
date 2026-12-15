@@ -41,7 +41,7 @@ public ProductAdapter(List<Product> datasList,Context context){
     @Override
     public View getView(int position, View convertView, ViewGroup parent) {
         LayoutInflater layoutInflater= LayoutInflater.from(mContext);
-        View view=layoutInflater.inflate(R.layout.adapter_product_item,null);
+        View view=layoutInflater.inflate(R.layout.adapter_product_grid_item,null);
         ProductListVH holder=new ProductListVH(view);
         holder.txtProductTitle.setText(productList.get(position).getProductTitle());
         holder.txtProductDescription.setText(productList.get(position).getProductDescription());

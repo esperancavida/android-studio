@@ -263,7 +263,7 @@ ActivityResultLauncher<Intent> signupResultLauncher =
                         Toast.LENGTH_SHORT).show();
 
                 Intent dashboardIntent = new Intent(
-                        LoginActivity.this, CategoryActivity.class);
+                        LoginActivity.this, ProductListViewActivity.class);
 
                 dashboardIntent.putExtra("Email", email);
 
